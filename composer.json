@@ -5,7 +5,7 @@
     "type": "project",
     "license": "GPL-3.0-or-later",
     "authors": [{
-        "name": "Konstantin Atanasov",
+        "name": "Intersoft",
         "email": "info@arikaim.com",
         "homepage": "http://arikaim.com"
     }],
@@ -38,6 +38,7 @@
         "arikaim/calendar-library": "*"
     },
     "config": {
+        "policy": false,
         "allow-plugins": {
             "arikaim/installer": true
         },

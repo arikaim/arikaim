@@ -3,6 +3,7 @@
  * Console commands classes
  */
 return [
+    'Arikaim\\Core\\App\\Commands\\DevServerCommand',  
     'Arikaim\\Core\\App\\Commands\\HelpCommand',      
     'Arikaim\\Core\\App\\Commands\\ClearLogsCommand',
     'Arikaim\\Core\\App\\Commands\\AdminResetCommand',
